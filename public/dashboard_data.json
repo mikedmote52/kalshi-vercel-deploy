@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:37:02.404Z",
+  "generated_at": "2026-11-29T21:37:11.768Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -22,8 +22,8 @@
       "contracts": 14,
       "price_cents": 34,
       "cost_dollars": 4.76,
-      "current_price_cents": 36,
-      "unrealized_pnl": 0.28000000000000025,
+      "current_price_cents": 33,
+      "unrealized_pnl": -0.13999999999999968,
       "realized_pnl": 0
     },
     {
@@ -55,8 +55,8 @@
       "contracts": 22,
       "price_cents": 64,
       "cost_dollars": 14.18,
-      "current_price_cents": 77,
-      "unrealized_pnl": 2.7600000000000016,
+      "current_price_cents": 76,
+      "unrealized_pnl": 2.539999999999999,
       "realized_pnl": 0
     },
     {
@@ -88,13 +88,13 @@
       "contracts": 14,
       "price_cents": 57,
       "cost_dollars": 7.98,
-      "current_price_cents": 69,
-      "unrealized_pnl": 1.6799999999999997,
+      "current_price_cents": 68,
+      "unrealized_pnl": 1.540000000000001,
       "realized_pnl": 0
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-11-28T21:37:02.404Z",
+    "timestamp": "2026-11-29T21:37:11.768Z",
     "markets_pulled": 48,
     "markets_analyzed": 48,
     "opportunities_found": 0,
@@ -116,16 +116,16 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 641,
+  "elapsed_ms": 663,
   "diagnostics": {
     "weather": [
       {
         "city": "NYC",
         "forecast": {
-          "raw_forecast_f": 51,
-          "corrected_f": 52,
+          "raw_forecast_f": 55,
+          "corrected_f": 56,
           "period_name": "This Afternoon",
-          "period_start": "2026-11-28T14:00:00-05:00"
+          "period_start": "2026-11-29T15:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -133,10 +133,10 @@
       {
         "city": "Chicago",
         "forecast": {
-          "raw_forecast_f": 52,
-          "corrected_f": 52.5,
+          "raw_forecast_f": 47,
+          "corrected_f": 47.5,
           "period_name": "This Afternoon",
-          "period_start": "2026-11-28T15:00:00-06:00"
+          "period_start": "2026-11-29T15:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -144,10 +144,10 @@
       {
         "city": "Miami",
         "forecast": {
-          "raw_forecast_f": 74,
-          "corrected_f": 77,
+          "raw_forecast_f": 80,
+          "corrected_f": 83,
           "period_name": "This Afternoon",
-          "period_start": "2026-11-28T15:00:00-05:00"
+          "period_start": "2026-11-29T16:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -155,10 +155,10 @@
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 75,
-          "corrected_f": 76.5,
+          "raw_forecast_f": 65,
+          "corrected_f": 66.5,
           "period_name": "This Afternoon",
-          "period_start": "2026-11-28T15:00:00-06:00"
+          "period_start": "2026-11-29T15:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
