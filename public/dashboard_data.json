@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:37:11.768Z",
+  "generated_at": "2026-12-01T04:32:33.928Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -22,8 +22,8 @@
       "contracts": 14,
       "price_cents": 34,
       "cost_dollars": 4.76,
-      "current_price_cents": 33,
-      "unrealized_pnl": -0.13999999999999968,
+      "current_price_cents": 32,
+      "unrealized_pnl": -0.27999999999999936,
       "realized_pnl": 0
     },
     {
@@ -33,8 +33,8 @@
       "contracts": 11,
       "price_cents": 47,
       "cost_dollars": 5.17,
-      "current_price_cents": 69,
-      "unrealized_pnl": 2.42,
+      "current_price_cents": 66,
+      "unrealized_pnl": 2.089999999999999,
       "realized_pnl": 0
     },
     {
@@ -55,8 +55,8 @@
       "contracts": 22,
       "price_cents": 64,
       "cost_dollars": 14.18,
-      "current_price_cents": 76,
-      "unrealized_pnl": 2.539999999999999,
+      "current_price_cents": 78,
+      "unrealized_pnl": 2.9800000000000004,
       "realized_pnl": 0
     },
     {
@@ -66,8 +66,8 @@
       "contracts": 11,
       "price_cents": 44,
       "cost_dollars": 4.84,
-      "current_price_cents": 59,
-      "unrealized_pnl": 1.6500000000000012,
+      "current_price_cents": 63,
+      "unrealized_pnl": 2.09,
       "realized_pnl": 0
     },
     {
@@ -77,8 +77,8 @@
       "contracts": 55,
       "price_cents": 10,
       "cost_dollars": 5.5,
-      "current_price_cents": 13,
-      "unrealized_pnl": 1.6500000000000004,
+      "current_price_cents": 10,
+      "unrealized_pnl": 0,
       "realized_pnl": 0
     },
     {
@@ -88,13 +88,13 @@
       "contracts": 14,
       "price_cents": 57,
       "cost_dollars": 7.98,
-      "current_price_cents": 68,
-      "unrealized_pnl": 1.540000000000001,
+      "current_price_cents": 70,
+      "unrealized_pnl": 1.8199999999999985,
       "realized_pnl": 0
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-11-29T21:37:11.768Z",
+    "timestamp": "2026-12-01T04:32:33.928Z",
     "markets_pulled": 48,
     "markets_analyzed": 48,
     "opportunities_found": 0,
@@ -116,16 +116,16 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 663,
+  "elapsed_ms": 314,
   "diagnostics": {
     "weather": [
       {
         "city": "NYC",
         "forecast": {
-          "raw_forecast_f": 55,
-          "corrected_f": 56,
-          "period_name": "This Afternoon",
-          "period_start": "2026-11-29T15:00:00-05:00"
+          "raw_forecast_f": 48,
+          "corrected_f": 49,
+          "period_name": "Tuesday",
+          "period_start": "2026-12-01T06:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -133,10 +133,10 @@
       {
         "city": "Chicago",
         "forecast": {
-          "raw_forecast_f": 47,
-          "corrected_f": 47.5,
-          "period_name": "This Afternoon",
-          "period_start": "2026-11-29T15:00:00-06:00"
+          "raw_forecast_f": 46,
+          "corrected_f": 46.5,
+          "period_name": "Tuesday",
+          "period_start": "2026-12-01T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -144,10 +144,10 @@
       {
         "city": "Miami",
         "forecast": {
-          "raw_forecast_f": 80,
-          "corrected_f": 83,
-          "period_name": "This Afternoon",
-          "period_start": "2026-11-29T16:00:00-05:00"
+          "raw_forecast_f": 83,
+          "corrected_f": 86,
+          "period_name": "Tuesday",
+          "period_start": "2026-12-01T06:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -155,10 +155,10 @@
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 65,
-          "corrected_f": 66.5,
-          "period_name": "This Afternoon",
-          "period_start": "2026-11-29T15:00:00-06:00"
+          "raw_forecast_f": 74,
+          "corrected_f": 75.5,
+          "period_name": "Tuesday",
+          "period_start": "2026-12-01T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -167,14 +167,14 @@
     "zero_dte": [
       {
         "index": "S&P 500",
-        "spot": 7297.49,
-        "vix": 23.81,
+        "spot": 7344.73,
+        "vix": 21.96,
         "markets_scanned": 0,
         "error": null
       },
       {
         "index": "Nasdaq 100",
-        "spot": 26726.389,
+        "spot": 27065.432,
         "vix": 33.34,
         "markets_scanned": 0,
         "error": null
