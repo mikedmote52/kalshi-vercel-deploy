@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:25:57.797Z",
+  "generated_at": "2026-12-02T12:19:21.068Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -11,8 +11,8 @@
       "contracts": 25,
       "price_cents": 2,
       "cost_dollars": 0.5,
-      "current_price_cents": 1,
-      "unrealized_pnl": -0.275,
+      "current_price_cents": 2,
+      "unrealized_pnl": -0.125,
       "realized_pnl": 0
     },
     {
@@ -22,8 +22,8 @@
       "contracts": 14,
       "price_cents": 34,
       "cost_dollars": 4.76,
-      "current_price_cents": 36,
-      "unrealized_pnl": 0.28000000000000025,
+      "current_price_cents": 37,
+      "unrealized_pnl": 0.41999999999999993,
       "realized_pnl": 0
     },
     {
@@ -55,8 +55,8 @@
       "contracts": 22,
       "price_cents": 64,
       "cost_dollars": 14.18,
-      "current_price_cents": 75,
-      "unrealized_pnl": 2.3200000000000003,
+      "current_price_cents": 73,
+      "unrealized_pnl": 1.879999999999999,
       "realized_pnl": 0
     },
     {
@@ -66,8 +66,8 @@
       "contracts": 11,
       "price_cents": 44,
       "cost_dollars": 4.84,
-      "current_price_cents": 63,
-      "unrealized_pnl": 2.09,
+      "current_price_cents": 60,
+      "unrealized_pnl": 1.7599999999999998,
       "realized_pnl": 0
     },
     {
@@ -88,13 +88,13 @@
       "contracts": 14,
       "price_cents": 57,
       "cost_dollars": 7.98,
-      "current_price_cents": 69,
-      "unrealized_pnl": 1.6799999999999997,
+      "current_price_cents": 72,
+      "unrealized_pnl": 2.0999999999999996,
       "realized_pnl": 0
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-01T09:25:57.797Z",
+    "timestamp": "2026-12-02T12:19:21.068Z",
     "markets_pulled": 24,
     "markets_analyzed": 24,
     "opportunities_found": 0,
@@ -116,16 +116,16 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 323,
+  "elapsed_ms": 600,
   "diagnostics": {
     "weather": [
       {
         "city": "NYC",
         "forecast": {
-          "raw_forecast_f": 50,
-          "corrected_f": 51,
-          "period_name": "Tuesday",
-          "period_start": "2026-12-01T06:00:00-05:00"
+          "raw_forecast_f": 49,
+          "corrected_f": 50,
+          "period_name": "Today",
+          "period_start": "2026-12-02T06:00:00-05:00"
         },
         "markets_scanned": 6,
         "error": null
@@ -133,10 +133,10 @@
       {
         "city": "Chicago",
         "forecast": {
-          "raw_forecast_f": 48,
-          "corrected_f": 48.5,
-          "period_name": "Tuesday",
-          "period_start": "2026-12-01T06:00:00-06:00"
+          "raw_forecast_f": 54,
+          "corrected_f": 54.5,
+          "period_name": "Today",
+          "period_start": "2026-12-02T06:00:00-06:00"
         },
         "markets_scanned": 6,
         "error": null
@@ -146,8 +146,8 @@
         "forecast": {
           "raw_forecast_f": 83,
           "corrected_f": 86,
-          "period_name": "Tuesday",
-          "period_start": "2026-12-01T06:00:00-05:00"
+          "period_name": "Today",
+          "period_start": "2026-12-02T07:00:00-05:00"
         },
         "markets_scanned": 6,
         "error": null
@@ -155,10 +155,10 @@
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 74,
-          "corrected_f": 75.5,
-          "period_name": "Tuesday",
-          "period_start": "2026-12-01T06:00:00-06:00"
+          "raw_forecast_f": 79,
+          "corrected_f": 80.5,
+          "period_name": "Wednesday",
+          "period_start": "2026-12-02T06:00:00-06:00"
         },
         "markets_scanned": 6,
         "error": null
@@ -167,19 +167,26 @@
     "zero_dte": [
       {
         "index": "S&P 500",
-        "spot": 7344.73,
-        "vix": 21.22,
+        "spot": 7404.2,
+        "vix": 19.54,
         "markets_scanned": 0,
         "error": null
       },
       {
         "index": "Nasdaq 100",
-        "spot": 27065.432,
-        "vix": 33.34,
+        "spot": 27523.768,
+        "vix": 27.26,
         "markets_scanned": 0,
         "error": null
       }
     ],
-    "econ_calendar": []
+    "econ_calendar": [
+      {
+        "event": "NFP November 2026",
+        "date": "2026-12-04",
+        "days_until": 2.05,
+        "markets_found": 0
+      }
+    ]
   }
 }
