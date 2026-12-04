@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:35:35.820Z",
+  "generated_at": "2026-12-04T21:53:24.466Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -11,8 +11,8 @@
       "contracts": 25,
       "price_cents": 2,
       "cost_dollars": 0.5,
-      "current_price_cents": 2,
-      "unrealized_pnl": -0.125,
+      "current_price_cents": 7,
+      "unrealized_pnl": 1.325,
       "realized_pnl": 0
     },
     {
@@ -55,8 +55,8 @@
       "contracts": 22,
       "price_cents": 64,
       "cost_dollars": 14.18,
-      "current_price_cents": 73,
-      "unrealized_pnl": 1.879999999999999,
+      "current_price_cents": 76,
+      "unrealized_pnl": 2.539999999999999,
       "realized_pnl": 0
     },
     {
@@ -77,8 +77,8 @@
       "contracts": 55,
       "price_cents": 10,
       "cost_dollars": 5.5,
-      "current_price_cents": 12,
-      "unrealized_pnl": 1.0999999999999996,
+      "current_price_cents": 10,
+      "unrealized_pnl": 0,
       "realized_pnl": 0
     },
     {
@@ -88,13 +88,13 @@
       "contracts": 14,
       "price_cents": 57,
       "cost_dollars": 7.98,
-      "current_price_cents": 72,
-      "unrealized_pnl": 2.0999999999999996,
+      "current_price_cents": 69,
+      "unrealized_pnl": 1.6799999999999997,
       "realized_pnl": 0
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-03T20:35:35.820Z",
+    "timestamp": "2026-12-04T21:53:24.466Z",
     "markets_pulled": 48,
     "markets_analyzed": 48,
     "opportunities_found": 0,
@@ -116,16 +116,16 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 453,
+  "elapsed_ms": 385,
   "diagnostics": {
     "weather": [
       {
         "city": "NYC",
         "forecast": {
-          "raw_forecast_f": 55,
-          "corrected_f": 56,
+          "raw_forecast_f": 58,
+          "corrected_f": 59,
           "period_name": "This Afternoon",
-          "period_start": "2026-12-03T13:00:00-05:00"
+          "period_start": "2026-12-04T16:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -133,10 +133,10 @@
       {
         "city": "Chicago",
         "forecast": {
-          "raw_forecast_f": 57,
-          "corrected_f": 57.5,
+          "raw_forecast_f": 56,
+          "corrected_f": 56.5,
           "period_name": "This Afternoon",
-          "period_start": "2026-12-03T14:00:00-06:00"
+          "period_start": "2026-12-04T15:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -147,7 +147,7 @@
           "raw_forecast_f": 84,
           "corrected_f": 87,
           "period_name": "This Afternoon",
-          "period_start": "2026-12-03T14:00:00-05:00"
+          "period_start": "2026-12-04T16:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -155,10 +155,10 @@
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 80,
-          "corrected_f": 81.5,
+          "raw_forecast_f": 84,
+          "corrected_f": 85.5,
           "period_name": "This Afternoon",
-          "period_start": "2026-12-03T13:00:00-06:00"
+          "period_start": "2026-12-04T15:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -167,14 +167,14 @@
     "zero_dte": [
       {
         "index": "S&P 500",
-        "spot": 7400.56,
-        "vix": 18.73,
+        "spot": 7297.07,
+        "vix": 21.67,
         "markets_scanned": 0,
         "error": null
       },
       {
         "index": "Nasdaq 100",
-        "spot": 27607.572,
+        "spot": 26895.387,
         "vix": 26.46,
         "markets_scanned": 0,
         "error": null
@@ -184,7 +184,7 @@
       {
         "event": "NFP November 2026",
         "date": "2026-12-04",
-        "days_until": 0.7,
+        "days_until": -0.35,
         "markets_found": 0
       }
     ]
