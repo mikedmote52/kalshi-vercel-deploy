@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:53:24.466Z",
+  "generated_at": "2026-12-05T02:31:56.319Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -94,7 +94,7 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-04T21:53:24.466Z",
+    "timestamp": "2026-12-05T02:31:56.319Z",
     "markets_pulled": 48,
     "markets_analyzed": 48,
     "opportunities_found": 0,
@@ -116,16 +116,16 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 385,
+  "elapsed_ms": 516,
   "diagnostics": {
     "weather": [
       {
         "city": "NYC",
         "forecast": {
-          "raw_forecast_f": 58,
-          "corrected_f": 59,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-04T16:00:00-05:00"
+          "raw_forecast_f": 64,
+          "corrected_f": 65,
+          "period_name": "Saturday",
+          "period_start": "2026-12-05T06:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -133,10 +133,10 @@
       {
         "city": "Chicago",
         "forecast": {
-          "raw_forecast_f": 56,
-          "corrected_f": 56.5,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-04T15:00:00-06:00"
+          "raw_forecast_f": 53,
+          "corrected_f": 53.5,
+          "period_name": "Saturday",
+          "period_start": "2026-12-05T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -146,8 +146,8 @@
         "forecast": {
           "raw_forecast_f": 84,
           "corrected_f": 87,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-04T16:00:00-05:00"
+          "period_name": "Saturday",
+          "period_start": "2026-12-05T06:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -157,8 +157,8 @@
         "forecast": {
           "raw_forecast_f": 84,
           "corrected_f": 85.5,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-04T15:00:00-06:00"
+          "period_name": "Saturday",
+          "period_start": "2026-12-05T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -180,13 +180,6 @@
         "error": null
       }
     ],
-    "econ_calendar": [
-      {
-        "event": "NFP November 2026",
-        "date": "2026-12-04",
-        "days_until": -0.35,
-        "markets_found": 0
-      }
-    ]
+    "econ_calendar": []
   }
 }
