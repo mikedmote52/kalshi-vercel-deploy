@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:24:46.242Z",
+  "generated_at": "2026-12-08T06:47:16.237Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -22,8 +22,8 @@
       "contracts": 14,
       "price_cents": 34,
       "cost_dollars": 4.76,
-      "current_price_cents": 35,
-      "unrealized_pnl": 0.13999999999999968,
+      "current_price_cents": 39,
+      "unrealized_pnl": 0.7000000000000002,
       "realized_pnl": 0
     },
     {
@@ -77,8 +77,8 @@
       "contracts": 55,
       "price_cents": 10,
       "cost_dollars": 5.5,
-      "current_price_cents": 12,
-      "unrealized_pnl": 1.0999999999999996,
+      "current_price_cents": 11,
+      "unrealized_pnl": 0.5499999999999998,
       "realized_pnl": 0
     },
     {
@@ -94,9 +94,9 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-08T03:24:46.242Z",
-    "markets_pulled": 48,
-    "markets_analyzed": 48,
+    "timestamp": "2026-12-08T06:47:16.237Z",
+    "markets_pulled": 36,
+    "markets_analyzed": 36,
     "opportunities_found": 0,
     "trades_placed": 0
   },
@@ -116,7 +116,7 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 649,
+  "elapsed_ms": 749,
   "diagnostics": {
     "weather": [
       {
@@ -127,7 +127,7 @@
           "period_name": "Tuesday",
           "period_start": "2026-12-08T06:00:00-05:00"
         },
-        "markets_scanned": 12,
+        "markets_scanned": 6,
         "error": null
       },
       {
@@ -149,7 +149,7 @@
           "period_name": "Tuesday",
           "period_start": "2026-12-08T06:00:00-05:00"
         },
-        "markets_scanned": 12,
+        "markets_scanned": 6,
         "error": null
       },
       {
@@ -175,7 +175,7 @@
       {
         "index": "Nasdaq 100",
         "spot": 26454.184,
-        "vix": 30.33,
+        "vix": 32.44,
         "markets_scanned": 0,
         "error": null
       }
@@ -184,7 +184,7 @@
       {
         "event": "CPI November 2026",
         "date": "2026-12-10",
-        "days_until": 2.42,
+        "days_until": 2.28,
         "markets_found": 187
       }
     ]
