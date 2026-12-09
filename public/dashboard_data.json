@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:35:03.560Z",
+  "generated_at": "2026-12-09T04:54:22.678Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -94,7 +94,7 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-09T00:35:03.560Z",
+    "timestamp": "2026-12-09T04:54:22.678Z",
     "markets_pulled": 48,
     "markets_analyzed": 48,
     "opportunities_found": 0,
@@ -116,7 +116,7 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 596,
+  "elapsed_ms": 393,
   "diagnostics": {
     "weather": [
       {
@@ -155,10 +155,10 @@
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 60,
-          "corrected_f": 61.5,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-08T17:00:00-06:00"
+          "raw_forecast_f": 65,
+          "corrected_f": 66.5,
+          "period_name": "Wednesday",
+          "period_start": "2026-12-09T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -175,7 +175,7 @@
       {
         "index": "Nasdaq 100",
         "spot": 26691.377,
-        "vix": 32.44,
+        "vix": 30.5,
         "markets_scanned": 0,
         "error": null
       }
@@ -184,7 +184,7 @@
       {
         "event": "CPI November 2026",
         "date": "2026-12-10",
-        "days_until": 1.54,
+        "days_until": 1.36,
         "markets_found": 187
       }
     ]
