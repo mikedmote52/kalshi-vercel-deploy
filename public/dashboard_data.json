@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:57:15.694Z",
+  "generated_at": "2026-12-10T08:54:41.914Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -22,8 +22,8 @@
       "contracts": 14,
       "price_cents": 34,
       "cost_dollars": 4.76,
-      "current_price_cents": 42,
-      "unrealized_pnl": 1.12,
+      "current_price_cents": 41,
+      "unrealized_pnl": 0.9799999999999995,
       "realized_pnl": 0
     },
     {
@@ -94,9 +94,9 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-10T04:57:15.694Z",
-    "markets_pulled": 48,
-    "markets_analyzed": 48,
+    "timestamp": "2026-12-10T08:54:41.914Z",
+    "markets_pulled": 24,
+    "markets_analyzed": 24,
     "opportunities_found": 0,
     "trades_placed": 0
   },
@@ -116,18 +116,18 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 453,
+  "elapsed_ms": 351,
   "diagnostics": {
     "weather": [
       {
         "city": "NYC",
         "forecast": {
-          "raw_forecast_f": 51,
-          "corrected_f": 52,
+          "raw_forecast_f": 52,
+          "corrected_f": 53,
           "period_name": "Thursday",
           "period_start": "2026-12-10T06:00:00-05:00"
         },
-        "markets_scanned": 12,
+        "markets_scanned": 6,
         "error": null
       },
       {
@@ -138,7 +138,7 @@
           "period_name": "Thursday",
           "period_start": "2026-12-10T06:00:00-06:00"
         },
-        "markets_scanned": 12,
+        "markets_scanned": 6,
         "error": null
       },
       {
@@ -149,18 +149,18 @@
           "period_name": "Thursday",
           "period_start": "2026-12-10T06:00:00-05:00"
         },
-        "markets_scanned": 12,
+        "markets_scanned": 6,
         "error": null
       },
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 68,
-          "corrected_f": 69.5,
+          "raw_forecast_f": 70,
+          "corrected_f": 71.5,
           "period_name": "Thursday",
           "period_start": "2026-12-10T06:00:00-06:00"
         },
-        "markets_scanned": 12,
+        "markets_scanned": 6,
         "error": null
       }
     ],
@@ -168,7 +168,7 @@
       {
         "index": "S&P 500",
         "spot": 7258.07,
-        "vix": 20.73,
+        "vix": 22,
         "markets_scanned": 0,
         "error": null
       },
@@ -184,7 +184,7 @@
       {
         "event": "CPI November 2026",
         "date": "2026-12-10",
-        "days_until": 0.36,
+        "days_until": 0.19,
         "markets_found": 187
       }
     ]
