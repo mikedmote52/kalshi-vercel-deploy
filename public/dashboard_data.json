@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:54:22.678Z",
+  "generated_at": "2026-12-10T04:57:15.694Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -22,8 +22,8 @@
       "contracts": 14,
       "price_cents": 34,
       "cost_dollars": 4.76,
-      "current_price_cents": 37,
-      "unrealized_pnl": 0.41999999999999993,
+      "current_price_cents": 42,
+      "unrealized_pnl": 1.12,
       "realized_pnl": 0
     },
     {
@@ -33,8 +33,8 @@
       "contracts": 11,
       "price_cents": 47,
       "cost_dollars": 5.17,
-      "current_price_cents": 65,
-      "unrealized_pnl": 1.9800000000000004,
+      "current_price_cents": 67,
+      "unrealized_pnl": 2.1999999999999993,
       "realized_pnl": 0
     },
     {
@@ -66,8 +66,8 @@
       "contracts": 11,
       "price_cents": 44,
       "cost_dollars": 4.84,
-      "current_price_cents": 61,
-      "unrealized_pnl": 1.87,
+      "current_price_cents": 55,
+      "unrealized_pnl": 1.2100000000000009,
       "realized_pnl": 0
     },
     {
@@ -88,13 +88,13 @@
       "contracts": 14,
       "price_cents": 57,
       "cost_dollars": 7.98,
-      "current_price_cents": 72,
-      "unrealized_pnl": 2.0999999999999996,
+      "current_price_cents": 70,
+      "unrealized_pnl": 1.8199999999999985,
       "realized_pnl": 0
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-09T04:54:22.678Z",
+    "timestamp": "2026-12-10T04:57:15.694Z",
     "markets_pulled": 48,
     "markets_analyzed": 48,
     "opportunities_found": 0,
@@ -116,16 +116,16 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 393,
+  "elapsed_ms": 453,
   "diagnostics": {
     "weather": [
       {
         "city": "NYC",
         "forecast": {
-          "raw_forecast_f": 50,
-          "corrected_f": 51,
-          "period_name": "Wednesday",
-          "period_start": "2026-12-09T06:00:00-05:00"
+          "raw_forecast_f": 51,
+          "corrected_f": 52,
+          "period_name": "Thursday",
+          "period_start": "2026-12-10T06:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -133,10 +133,10 @@
       {
         "city": "Chicago",
         "forecast": {
-          "raw_forecast_f": 47,
-          "corrected_f": 47.5,
-          "period_name": "Wednesday",
-          "period_start": "2026-12-09T06:00:00-06:00"
+          "raw_forecast_f": 42,
+          "corrected_f": 42.5,
+          "period_name": "Thursday",
+          "period_start": "2026-12-10T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -144,10 +144,10 @@
       {
         "city": "Miami",
         "forecast": {
-          "raw_forecast_f": 84,
-          "corrected_f": 87,
-          "period_name": "Wednesday",
-          "period_start": "2026-12-09T06:00:00-05:00"
+          "raw_forecast_f": 86,
+          "corrected_f": 89,
+          "period_name": "Thursday",
+          "period_start": "2026-12-10T06:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -155,10 +155,10 @@
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 65,
-          "corrected_f": 66.5,
-          "period_name": "Wednesday",
-          "period_start": "2026-12-09T06:00:00-06:00"
+          "raw_forecast_f": 68,
+          "corrected_f": 69.5,
+          "period_name": "Thursday",
+          "period_start": "2026-12-10T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -167,15 +167,15 @@
     "zero_dte": [
       {
         "index": "S&P 500",
-        "spot": 7257.08,
-        "vix": 21.83,
+        "spot": 7258.07,
+        "vix": 20.73,
         "markets_scanned": 0,
         "error": null
       },
       {
         "index": "Nasdaq 100",
-        "spot": 26691.377,
-        "vix": 30.5,
+        "spot": 26852.44,
+        "vix": 28.87,
         "markets_scanned": 0,
         "error": null
       }
@@ -184,7 +184,7 @@
       {
         "event": "CPI November 2026",
         "date": "2026-12-10",
-        "days_until": 1.36,
+        "days_until": 0.36,
         "markets_found": 187
       }
     ]
