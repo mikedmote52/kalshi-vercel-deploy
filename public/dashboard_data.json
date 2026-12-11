@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:00:51.696Z",
+  "generated_at": "2026-12-11T10:26:34.079Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -22,8 +22,8 @@
       "contracts": 14,
       "price_cents": 34,
       "cost_dollars": 4.76,
-      "current_price_cents": 41,
-      "unrealized_pnl": 0.9799999999999995,
+      "current_price_cents": 40,
+      "unrealized_pnl": 0.8400000000000007,
       "realized_pnl": 0
     },
     {
@@ -94,7 +94,7 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-11T07:00:51.696Z",
+    "timestamp": "2026-12-11T10:26:34.079Z",
     "markets_pulled": 24,
     "markets_analyzed": 24,
     "opportunities_found": 0,
@@ -116,7 +116,7 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 1592,
+  "elapsed_ms": 411,
   "diagnostics": {
     "weather": [
       {
@@ -168,7 +168,7 @@
       {
         "index": "S&P 500",
         "spot": 7046.57,
-        "vix": 26.23,
+        "vix": 26.61,
         "markets_scanned": 0,
         "error": null
       },
