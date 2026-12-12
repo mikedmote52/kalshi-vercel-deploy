@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:58:36.715Z",
+  "generated_at": "2026-12-12T10:38:14.551Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -94,7 +94,7 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-12T06:58:36.715Z",
+    "timestamp": "2026-12-12T10:38:14.551Z",
     "markets_pulled": 24,
     "markets_analyzed": 24,
     "opportunities_found": 0,
@@ -116,7 +116,7 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 530,
+  "elapsed_ms": 766,
   "diagnostics": {
     "weather": [
       {
