@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:32:06.064Z",
+  "generated_at": "2026-12-14T04:53:21.773Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -22,8 +22,8 @@
       "contracts": 14,
       "price_cents": 34,
       "cost_dollars": 4.76,
-      "current_price_cents": 40,
-      "unrealized_pnl": 0.8400000000000007,
+      "current_price_cents": 43,
+      "unrealized_pnl": 1.2599999999999998,
       "realized_pnl": 0
     },
     {
@@ -66,8 +66,8 @@
       "contracts": 11,
       "price_cents": 44,
       "cost_dollars": 4.84,
-      "current_price_cents": 55,
-      "unrealized_pnl": 1.2100000000000009,
+      "current_price_cents": 54,
+      "unrealized_pnl": 1.1000000000000005,
       "realized_pnl": 0
     },
     {
@@ -94,9 +94,9 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-13T05:32:06.064Z",
-    "markets_pulled": 36,
-    "markets_analyzed": 36,
+    "timestamp": "2026-12-14T04:53:21.773Z",
+    "markets_pulled": 48,
+    "markets_analyzed": 48,
     "opportunities_found": 0,
     "trades_placed": 0
   },
@@ -116,27 +116,27 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 529,
+  "elapsed_ms": 646,
   "diagnostics": {
     "weather": [
       {
         "city": "NYC",
         "forecast": {
-          "raw_forecast_f": 55,
-          "corrected_f": 56,
-          "period_name": "Sunday",
-          "period_start": "2026-12-13T06:00:00-05:00"
+          "raw_forecast_f": 63,
+          "corrected_f": 64,
+          "period_name": "Monday",
+          "period_start": "2026-12-14T06:00:00-05:00"
         },
-        "markets_scanned": 6,
+        "markets_scanned": 12,
         "error": null
       },
       {
         "city": "Chicago",
         "forecast": {
-          "raw_forecast_f": 42,
-          "corrected_f": 42.5,
-          "period_name": "Sunday",
-          "period_start": "2026-12-13T06:00:00-06:00"
+          "raw_forecast_f": 40,
+          "corrected_f": 40.5,
+          "period_name": "Monday",
+          "period_start": "2026-12-14T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -144,21 +144,21 @@
       {
         "city": "Miami",
         "forecast": {
-          "raw_forecast_f": 83,
-          "corrected_f": 86,
-          "period_name": "Sunday",
-          "period_start": "2026-12-13T06:00:00-05:00"
+          "raw_forecast_f": 85,
+          "corrected_f": 88,
+          "period_name": "Monday",
+          "period_start": "2026-12-14T06:00:00-05:00"
         },
-        "markets_scanned": 6,
+        "markets_scanned": 12,
         "error": null
       },
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 63,
-          "corrected_f": 64.5,
-          "period_name": "Sunday",
-          "period_start": "2026-12-13T06:00:00-06:00"
+          "raw_forecast_f": 55,
+          "corrected_f": 56.5,
+          "period_name": "Monday",
+          "period_start": "2026-12-14T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -180,6 +180,13 @@
         "error": null
       }
     ],
-    "econ_calendar": []
+    "econ_calendar": [
+      {
+        "event": "FOMC",
+        "date": "2026-12-16",
+        "days_until": 2.36,
+        "markets_found": 200
+      }
+    ]
   }
 }
