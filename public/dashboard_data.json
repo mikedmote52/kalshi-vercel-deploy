@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:15:24.858Z",
+  "generated_at": "2026-12-15T14:59:58.386Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -22,8 +22,8 @@
       "contracts": 14,
       "price_cents": 34,
       "cost_dollars": 4.76,
-      "current_price_cents": 43,
-      "unrealized_pnl": 1.2599999999999998,
+      "current_price_cents": 39,
+      "unrealized_pnl": 0.7000000000000002,
       "realized_pnl": 0
     },
     {
@@ -94,7 +94,7 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-15T11:15:24.858Z",
+    "timestamp": "2026-12-15T14:59:58.386Z",
     "markets_pulled": 24,
     "markets_analyzed": 24,
     "opportunities_found": 0,
@@ -116,7 +116,7 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 825,
+  "elapsed_ms": 673,
   "diagnostics": {
     "weather": [
       {
@@ -125,7 +125,7 @@
           "raw_forecast_f": 63,
           "corrected_f": 64,
           "period_name": "Today",
-          "period_start": "2026-12-15T06:00:00-05:00"
+          "period_start": "2026-12-15T09:00:00-05:00"
         },
         "markets_scanned": 6,
         "error": null
@@ -135,8 +135,8 @@
         "forecast": {
           "raw_forecast_f": 35,
           "corrected_f": 35.5,
-          "period_name": "Tuesday",
-          "period_start": "2026-12-15T06:00:00-06:00"
+          "period_name": "Today",
+          "period_start": "2026-12-15T08:00:00-06:00"
         },
         "markets_scanned": 6,
         "error": null
@@ -147,7 +147,7 @@
           "raw_forecast_f": 82,
           "corrected_f": 85,
           "period_name": "Today",
-          "period_start": "2026-12-15T06:00:00-05:00"
+          "period_start": "2026-12-15T09:00:00-05:00"
         },
         "markets_scanned": 6,
         "error": null
@@ -157,8 +157,8 @@
         "forecast": {
           "raw_forecast_f": 60,
           "corrected_f": 61.5,
-          "period_name": "Tuesday",
-          "period_start": "2026-12-15T06:00:00-06:00"
+          "period_name": "Today",
+          "period_start": "2026-12-15T08:00:00-06:00"
         },
         "markets_scanned": 6,
         "error": null
@@ -167,15 +167,15 @@
     "zero_dte": [
       {
         "index": "S&P 500",
-        "spot": 6984.58,
-        "vix": 23.99,
+        "spot": 6985.35,
+        "vix": 23.67,
         "markets_scanned": 0,
         "error": null
       },
       {
         "index": "Nasdaq 100",
-        "spot": 25951.63,
-        "vix": 31.72,
+        "spot": 26030.36,
+        "vix": 30.54,
         "markets_scanned": 0,
         "error": null
       }
@@ -184,7 +184,7 @@
       {
         "event": "FOMC",
         "date": "2026-12-16",
-        "days_until": 1.09,
+        "days_until": 0.94,
         "markets_found": 200
       }
     ]
