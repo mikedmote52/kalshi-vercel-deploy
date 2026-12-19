@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:45:53.594Z",
+  "generated_at": "2026-12-19T18:09:50.517Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -66,8 +66,8 @@
       "contracts": 11,
       "price_cents": 44,
       "cost_dollars": 4.84,
-      "current_price_cents": 58,
-      "unrealized_pnl": 1.540000000000001,
+      "current_price_cents": 54,
+      "unrealized_pnl": 1.1000000000000005,
       "realized_pnl": 0
     },
     {
@@ -94,7 +94,7 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-18T23:45:53.594Z",
+    "timestamp": "2026-12-19T18:09:50.517Z",
     "markets_pulled": 48,
     "markets_analyzed": 48,
     "opportunities_found": 0,
@@ -116,16 +116,16 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 541,
+  "elapsed_ms": 683,
   "diagnostics": {
     "weather": [
       {
         "city": "NYC",
         "forecast": {
-          "raw_forecast_f": 47,
-          "corrected_f": 48,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-18T13:00:00-05:00"
+          "raw_forecast_f": 41,
+          "corrected_f": 42,
+          "period_name": "Today",
+          "period_start": "2026-12-19T06:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -133,10 +133,10 @@
       {
         "city": "Chicago",
         "forecast": {
-          "raw_forecast_f": 35,
-          "corrected_f": 35.5,
+          "raw_forecast_f": 41,
+          "corrected_f": 41.5,
           "period_name": "This Afternoon",
-          "period_start": "2026-12-18T17:00:00-06:00"
+          "period_start": "2026-12-19T12:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -146,8 +146,8 @@
         "forecast": {
           "raw_forecast_f": 72,
           "corrected_f": 75,
-          "period_name": "Saturday",
-          "period_start": "2026-12-19T06:00:00-05:00"
+          "period_name": "Today",
+          "period_start": "2026-12-19T11:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -155,10 +155,10 @@
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 70,
-          "corrected_f": 71.5,
+          "raw_forecast_f": 65,
+          "corrected_f": 66.5,
           "period_name": "This Afternoon",
-          "period_start": "2026-12-18T17:00:00-06:00"
+          "period_start": "2026-12-19T12:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
