@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:58:31.017Z",
+  "generated_at": "2026-12-22T02:15:06.502Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -94,7 +94,7 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-21T21:58:31.017Z",
+    "timestamp": "2026-12-22T02:15:06.502Z",
     "markets_pulled": 48,
     "markets_analyzed": 48,
     "opportunities_found": 0,
@@ -116,16 +116,16 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 758,
+  "elapsed_ms": 2671,
   "diagnostics": {
     "weather": [
       {
         "city": "NYC",
         "forecast": {
-          "raw_forecast_f": 52,
-          "corrected_f": 53,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-21T16:00:00-05:00"
+          "raw_forecast_f": 46,
+          "corrected_f": 47,
+          "period_name": "Tuesday",
+          "period_start": "2026-12-22T06:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -133,10 +133,10 @@
       {
         "city": "Chicago",
         "forecast": {
-          "raw_forecast_f": 44,
-          "corrected_f": 44.5,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-21T15:00:00-06:00"
+          "raw_forecast_f": 55,
+          "corrected_f": 55.5,
+          "period_name": "Tuesday",
+          "period_start": "2026-12-22T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -144,10 +144,10 @@
       {
         "city": "Miami",
         "forecast": {
-          "raw_forecast_f": 76,
-          "corrected_f": 79,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-21T16:00:00-05:00"
+          "raw_forecast_f": 79,
+          "corrected_f": 82,
+          "period_name": "Tuesday",
+          "period_start": "2026-12-22T06:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -155,10 +155,10 @@
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 71,
-          "corrected_f": 72.5,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-21T15:00:00-06:00"
+          "raw_forecast_f": 77,
+          "corrected_f": 78.5,
+          "period_name": "Tuesday",
+          "period_start": "2026-12-22T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
