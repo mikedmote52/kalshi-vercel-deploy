@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:41:31.252Z",
+  "generated_at": "2026-12-29T03:04:48.980Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -22,8 +22,8 @@
       "contracts": 14,
       "price_cents": 34,
       "cost_dollars": 4.76,
-      "current_price_cents": 38,
-      "unrealized_pnl": 0.5600000000000005,
+      "current_price_cents": 36,
+      "unrealized_pnl": 0.28000000000000025,
       "realized_pnl": 0
     },
     {
@@ -94,7 +94,7 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-28T23:41:31.252Z",
+    "timestamp": "2026-12-29T03:04:48.980Z",
     "markets_pulled": 48,
     "markets_analyzed": 48,
     "opportunities_found": 0,
@@ -116,7 +116,7 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 381,
+  "elapsed_ms": 568,
   "diagnostics": {
     "weather": [
       {
@@ -133,10 +133,10 @@
       {
         "city": "Chicago",
         "forecast": {
-          "raw_forecast_f": 41,
-          "corrected_f": 41.5,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-28T17:00:00-06:00"
+          "raw_forecast_f": 42,
+          "corrected_f": 42.5,
+          "period_name": "Tuesday",
+          "period_start": "2026-12-29T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -155,10 +155,10 @@
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 65,
-          "corrected_f": 66.5,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-28T17:00:00-06:00"
+          "raw_forecast_f": 61,
+          "corrected_f": 62.5,
+          "period_name": "Tuesday",
+          "period_start": "2026-12-29T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
