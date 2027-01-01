@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:49:08.820Z",
+  "generated_at": "2027-01-01T01:28:12.227Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -94,7 +94,7 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2026-12-31T20:49:08.820Z",
+    "timestamp": "2027-01-01T01:28:12.227Z",
     "markets_pulled": 48,
     "markets_analyzed": 48,
     "opportunities_found": 0,
@@ -116,16 +116,16 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 604,
+  "elapsed_ms": 612,
   "diagnostics": {
     "weather": [
       {
         "city": "NYC",
         "forecast": {
-          "raw_forecast_f": 44,
-          "corrected_f": 45,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-31T13:00:00-05:00"
+          "raw_forecast_f": 45,
+          "corrected_f": 46,
+          "period_name": "New Year's Day",
+          "period_start": "2027-01-01T06:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -133,10 +133,10 @@
       {
         "city": "Chicago",
         "forecast": {
-          "raw_forecast_f": 43,
-          "corrected_f": 43.5,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-31T13:00:00-06:00"
+          "raw_forecast_f": 42,
+          "corrected_f": 42.5,
+          "period_name": "New Year's Day",
+          "period_start": "2027-01-01T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -146,8 +146,8 @@
         "forecast": {
           "raw_forecast_f": 72,
           "corrected_f": 75,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-31T15:00:00-05:00"
+          "period_name": "New Year's Day",
+          "period_start": "2027-01-01T06:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -155,10 +155,10 @@
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 73,
-          "corrected_f": 74.5,
-          "period_name": "This Afternoon",
-          "period_start": "2026-12-31T14:00:00-06:00"
+          "raw_forecast_f": 80,
+          "corrected_f": 81.5,
+          "period_name": "New Year's Day",
+          "period_start": "2027-01-01T06:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -167,15 +167,15 @@
     "zero_dte": [
       {
         "index": "S&P 500",
-        "spot": 7255.71,
-        "vix": 17.95,
+        "spot": 7265.61,
+        "vix": 17.69,
         "markets_scanned": 0,
         "error": null
       },
       {
         "index": "Nasdaq 100",
-        "spot": 27218.412,
-        "vix": 23.82,
+        "spot": 27264.361,
+        "vix": 23.6,
         "markets_scanned": 0,
         "error": null
       }
