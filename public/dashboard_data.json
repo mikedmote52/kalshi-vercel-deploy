@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:28:12.227Z",
+  "generated_at": "2027-01-01T21:12:08.310Z",
   "balance": 0.83,
   "total_pnl": 156.24,
   "positions": 8,
@@ -12,7 +12,7 @@
       "price_cents": 2,
       "cost_dollars": 0.5,
       "current_price_cents": 8,
-      "unrealized_pnl": 1.525,
+      "unrealized_pnl": 1.475,
       "realized_pnl": 0
     },
     {
@@ -22,8 +22,8 @@
       "contracts": 14,
       "price_cents": 34,
       "cost_dollars": 4.76,
-      "current_price_cents": 38,
-      "unrealized_pnl": 0.5600000000000005,
+      "current_price_cents": 40,
+      "unrealized_pnl": 0.8400000000000007,
       "realized_pnl": 0
     },
     {
@@ -33,8 +33,8 @@
       "contracts": 11,
       "price_cents": 47,
       "cost_dollars": 5.17,
-      "current_price_cents": 66,
-      "unrealized_pnl": 2.089999999999999,
+      "current_price_cents": 61,
+      "unrealized_pnl": 1.54,
       "realized_pnl": 0
     },
     {
@@ -55,8 +55,8 @@
       "contracts": 22,
       "price_cents": 64,
       "cost_dollars": 14.18,
-      "current_price_cents": 69,
-      "unrealized_pnl": 1,
+      "current_price_cents": 72,
+      "unrealized_pnl": 1.6600000000000001,
       "realized_pnl": 0
     },
     {
@@ -66,8 +66,8 @@
       "contracts": 11,
       "price_cents": 44,
       "cost_dollars": 4.84,
-      "current_price_cents": 58,
-      "unrealized_pnl": 1.540000000000001,
+      "current_price_cents": 62,
+      "unrealized_pnl": 1.9800000000000004,
       "realized_pnl": 0
     },
     {
@@ -77,8 +77,8 @@
       "contracts": 55,
       "price_cents": 10,
       "cost_dollars": 5.5,
-      "current_price_cents": 11,
-      "unrealized_pnl": 0.5499999999999998,
+      "current_price_cents": 10,
+      "unrealized_pnl": 0,
       "realized_pnl": 0
     },
     {
@@ -94,7 +94,7 @@
     }
   ],
   "latest_scan": {
-    "timestamp": "2027-01-01T01:28:12.227Z",
+    "timestamp": "2027-01-01T21:12:08.310Z",
     "markets_pulled": 48,
     "markets_analyzed": 48,
     "opportunities_found": 0,
@@ -116,16 +116,16 @@
     }
   ],
   "performance": null,
-  "elapsed_ms": 612,
+  "elapsed_ms": 611,
   "diagnostics": {
     "weather": [
       {
         "city": "NYC",
         "forecast": {
-          "raw_forecast_f": 45,
-          "corrected_f": 46,
+          "raw_forecast_f": 44,
+          "corrected_f": 45,
           "period_name": "New Year's Day",
-          "period_start": "2027-01-01T06:00:00-05:00"
+          "period_start": "2027-01-01T15:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -136,7 +136,7 @@
           "raw_forecast_f": 42,
           "corrected_f": 42.5,
           "period_name": "New Year's Day",
-          "period_start": "2027-01-01T06:00:00-06:00"
+          "period_start": "2027-01-01T15:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -144,10 +144,10 @@
       {
         "city": "Miami",
         "forecast": {
-          "raw_forecast_f": 72,
-          "corrected_f": 75,
+          "raw_forecast_f": 73,
+          "corrected_f": 76,
           "period_name": "New Year's Day",
-          "period_start": "2027-01-01T06:00:00-05:00"
+          "period_start": "2027-01-01T16:00:00-05:00"
         },
         "markets_scanned": 12,
         "error": null
@@ -155,10 +155,10 @@
       {
         "city": "Austin",
         "forecast": {
-          "raw_forecast_f": 80,
-          "corrected_f": 81.5,
+          "raw_forecast_f": 79,
+          "corrected_f": 80.5,
           "period_name": "New Year's Day",
-          "period_start": "2027-01-01T06:00:00-06:00"
+          "period_start": "2027-01-01T15:00:00-06:00"
         },
         "markets_scanned": 12,
         "error": null
